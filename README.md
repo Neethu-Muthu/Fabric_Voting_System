@@ -5,7 +5,8 @@
 
 ## 📖 Overview
 
-![Home Screen](![Home Screen](https://github.com/Neethu-Muthu/SecureBallot-Hyperledger/VoteApp/ui/src/assets/images/voteapp.png.).
+![Home Screen](https://raw.githubusercontent.com/Neethu-Muthu/Fabric_Voting_System/main/VoteApp/ui/src/assets/images/voteapp.png)
+
 
 
 
