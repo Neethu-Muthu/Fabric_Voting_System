@@ -5,7 +5,7 @@
 
 ## 📖 Overview
 
-![Home Screen](![Home Screen](https://github.com/Neethu-Muthu/SecureBallot-Hyperledger/VoteApp/ui/src/assets/images/Screenshot from 2025-03-24 16-56-00.png.).
+![Home Screen](![Home Screen](https://github.com/Neethu-Muthu/SecureBallot-Hyperledger/VoteApp/ui/src/assets/images/voteapp.png.).
 
 
 
@@ -69,11 +69,12 @@ By leveraging **chaincode** and **CouchDB** for advanced queries, this system of
 
 1. **Clone the Repository:**
    ````bash
-   git clone https://github.com/yourusername/fabric-network-voting.git
-   cd fabric-network-voting
-   for start the network you can use ./startNetwork.sh
+   git clone https://github.com/yourusername/fabric--voting-system.git
+   cd fabric-voting-system
+   cd AutomobileNetwork
+   for start the network you can use ./startAutomobileNetwork1.sh
    After starting the network you can run frontend application : for backend you can use node app.js and for ui part npm run dev
-   for stop the network you can use ./stopNetwork.sh
+   for stop the network you can use ./stopAutomobileNetwork.sh
    bash```
    ````
 
